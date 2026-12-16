@@ -23,8 +23,7 @@
   const scene = document.querySelector(".lab-scene");
   const plane = scene?.querySelector(".lab-plane");
   const sidebar = document.querySelector(".lab-parts");
-  const controls = document.querySelector(".lab-view-controls");
-  if (!plane || !sidebar || !controls) return;
+  if (!plane || !sidebar) return;
   const pins = [...plane.querySelectorAll("[data-pin]")];
   const arrows = [...plane.querySelectorAll("[data-arrow]")];
   const parts = [...sidebar.querySelectorAll("[data-part]")];
@@ -50,27 +49,4 @@
     });
   }
   sync();
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const hover = window.matchMedia("(hover: hover) and (pointer: fine)");
-  let angle = 0;
-  const tilt = (x,y) => {
-    if (reduce.matches) return;
-    plane.style.setProperty("--rx", x + "deg");
-    plane.style.setProperty("--ry", y + "deg");
-  };
-  const restore = () => tilt(Math.abs(angle) * 2, angle * 9);
-  for (const button of controls.querySelectorAll("[data-angle]")) {
-    button.addEventListener("click", () => {
-      angle = Number(button.dataset.angle);
-      restore();
-    });
-  }
-  scene.addEventListener("pointermove", (event) => {
-    if (!hover.matches || event.pointerType !== "mouse" || event.target.closest("button")) return;
-    const rect = scene.getBoundingClientRect();
-    tilt((.5 - (event.clientY - rect.top) / rect.height) * 8,
-      (((event.clientX - rect.left) / rect.width) - .5) * 12 + angle * 9);
-  });
-  scene.addEventListener("pointerleave", restore);
-  controls.hidden = false;
 })();
