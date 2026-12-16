@@ -26,6 +26,7 @@
       <p class="eyebrow"><i aria-hidden="true"></i> KIT QUITAPELOS · CASA + AUTO</p>
       <h1 id="titulo">Menos pelos.<br>Más sillón.</h1>
       <p class="hero-lead">Un kit reutilizable para levantar pelos de mascota del sillón y del asiento del auto, sin depender de rollos adhesivos.</p>
+      <p class="hero-price"><strong>$22.900 <small>ARS</small></strong><span>Precio de prueba · sin compra habilitada</span></p>
       <div class="actions"><a class="button primary" href="#kit">Ver qué trae el kit</a><a class="button secondary" href="#usos">Verlo en uso</a></div>
       <p class="hero-note">Dos herramientas, una para cada tamaño de tarea.</p>
     </div>
@@ -52,6 +53,44 @@
     <div class="use-case" id="uso-auto" data-panel="auto">
       <figure><img src="../assets/auto.webp" alt="Ilustración de la pieza compacta sobre un asiento de tela del auto" width="762" height="506" loading="lazy"><figcaption>Imagen ilustrativa</figcaption></figure>
       <div class="use-copy"><p class="eyebrow">AUTO · PIEZA COMPACTA</p><h3>Para bordes y espacios chicos.</h3><p>La pieza compacta está pensada para tapizados textiles y lugares donde el cepillo ancho resulta incómodo. Evitá cuero, ecocuero y tejidos delicados hasta validar compatibilidad.</p></div>
+    </div>
+  </section>
+
+  <section class="block product-lab" id="explorar" aria-labelledby="lab-title">
+    <header class="lab-header">
+      <div><p class="eyebrow">FIRULETE / VISTA DE PRODUCTO</p><h2 id="lab-title">Cada pieza tiene su lugar.</h2></div>
+      <p>Tocá un marcador o elegí una pieza para ver qué función cumple.</p>
+    </header>
+    <div class="lab-grid">
+      <figure class="lab-figure">
+        <div class="lab-scene" id="visor-kit">
+          <div class="lab-plane">
+            <img src="../assets/kit.webp" alt="Vista ilustrativa del kit: cepillo ancho a la izquierda, funda detrás y pieza compacta abajo a la derecha." width="762" height="506" loading="lazy">
+            <svg class="lab-arrows" viewBox="0 0 762 506" aria-hidden="true">
+              <defs><marker id="lab-tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#eaffac"/></marker></defs>
+              <path data-arrow="1" d="M83 182 L139 182 L223 310" marker-end="url(#lab-tip)"/>
+              <path data-arrow="2" d="M670 108 L634 108 L541 208" marker-end="url(#lab-tip)"/>
+              <path data-arrow="3" d="M678 444 L638 444 L530 415" marker-end="url(#lab-tip)"/>
+            </svg>
+            <button class="lab-pin" type="button" data-pin="1" aria-label="01 Superficie del cepillo ancho" aria-controls="lab-parts" aria-pressed="true" hidden>01</button>
+            <button class="lab-pin" type="button" data-pin="2" aria-label="02 Funda de guardado" aria-controls="lab-parts" aria-pressed="false" hidden>02</button>
+            <button class="lab-pin" type="button" data-pin="3" aria-label="03 Pieza compacta" aria-controls="lab-parts" aria-pressed="false" hidden>03</button>
+          </div>
+        </div>
+        <figcaption>Imagen conceptual con efecto de perspectiva, no es un modelo 3D.</figcaption>
+      </figure>
+      <div class="lab-side">
+        <div class="lab-view-controls" aria-label="Perspectiva de la imagen" role="group" hidden>
+          <button type="button" data-angle="-1" aria-label="Inclinar a la izquierda" aria-controls="visor-kit">↶</button>
+          <button type="button" data-angle="1" aria-label="Inclinar a la derecha" aria-controls="visor-kit">↷</button>
+          <button type="button" data-angle="0" aria-controls="visor-kit">Centrar</button>
+        </div>
+        <div class="lab-parts" id="lab-parts">
+          <details data-part="1" open><summary><span>01</span> Superficie del cepillo</summary><p>La cara ancha está pensada para pasar por zonas grandes del tapizado. En la imagen presenta textura textil; el material exacto queda por confirmar con la muestra.</p></details>
+          <details data-part="2" open><summary><span>02</span> Funda de guardado</summary><p>Recibe el cepillo ancho cuando terminás de usarlo. Ajuste y acabado a confirmar con la muestra.</p></details>
+          <details data-part="3" open><summary><span>03</span> Pieza compacta</summary><p>Su tamaño está pensado para bordes y rincones del tapizado donde no entra el cepillo ancho.</p></details>
+        </div>
+      </div>
     </div>
   </section>
 
